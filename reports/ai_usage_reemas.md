@@ -23,5 +23,9 @@ project-path handling. An unsuitable prediction was also recorded
 for later error analysis.
 
 ## Current Status
-The model is an experimental baseline. Final preprocessing
-integration and model evaluation are still pending. 
+Shared preprocessing has been integrated into the pipeline.
+AI assistance also supported configuration and dependency updates.
+
+The combined test suite passed 87 tests, and model loading was
+verified in a fresh Python process. Model evaluation and comparison
+with Logistic Regression are still pending. 
