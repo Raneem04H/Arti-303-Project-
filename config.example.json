@@ -1,0 +1,8 @@
+{
+  "dataset_path": "Data/processed/cleaned_tickets.csv",
+  "input_column": "ticket_text",
+  "target_column": "queue",
+  "test_size": 0.20,
+  "random_state": 42,
+  "naive_bayes_alpha": 1.0
+}
