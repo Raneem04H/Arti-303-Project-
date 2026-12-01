@@ -1,7 +1,7 @@
 {
   "stage": "shared_preprocessing_pending_evaluation",
   "model_file": "models/naive_bayes_pipeline.pkl",
-  "model_sha256": "55e2b44f504e062341a22ca272ce3c37178be53054825601b81d4f1cd2d2ad80",
+  "model_sha256": "15de841a889b6975ce13adea7fa58e072741d09875319a9d1989eaecb60f0fbd",
   "config": {
     "dataset_path": "Data/processed/cleaned_tickets.csv",
     "input_column": "ticket_text",
@@ -10,7 +10,7 @@
     "random_state": 42,
     "naive_bayes_alpha": 1.0
   },
-  "dataset_sha256": "f218f6d5e1bc4bef0c11612e45ce935e613f5bb068965ce5ee4afa30c70e5024",
+  "dataset_sha256": "5716de747e52c3a230fdcb926ce9f85d413414a5315c8057f13320c69761a34d",
   "input_contract": "Combined subject and body as text. The pipeline applies shared clean_text internally.",
   "training_rows": 13070,
   "test_rows": 3268,
@@ -16385,7 +16385,7 @@
     "force_alpha": true
   },
   "versions": {
-    "python": "3.13.14",
+    "python": "3.12.10",
     "pandas": "3.1.1",
     "scikit-learn": "1.9.1",
     "joblib": "1.6.0",
