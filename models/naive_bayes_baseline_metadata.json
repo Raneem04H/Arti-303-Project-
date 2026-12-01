@@ -1,7 +1,7 @@
 {
   "stage": "experimental_baseline_before_part2",
   "dataset": "Data/processed/english_tickets.csv",
-  "dataset_sha256": "125c711e0080c0ae64d7bf6e273fec9c4dda9a9bd83c931e29885df59d563872",
+  "dataset_sha256": "6b30e3c048575bad18369ecae089f992cfbd207ea5e69b60cb1d3e5cde34aca4",
   "input_columns": [
     "subject",
     "body"
@@ -16363,7 +16363,7 @@
   },
   "naive_bayes_alpha": 1.0,
   "versions": {
-    "python": "3.13.14",
+    "python": "3.12.10",
     "pandas": "3.1.1",
     "scikit-learn": "1.9.1",
     "joblib": "1.6.0"

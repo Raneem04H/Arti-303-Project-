@@ -9,7 +9,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 
 from src.preprocessing import clean_text, TFIDF_TOKEN_PATTERN
-
+from src.dataset_hash import compute_dataset_hash
 
 logger = logging.getLogger(__name__)
 
@@ -92,7 +92,6 @@ def load_model(file_path):
 
 if __name__ == "__main__":
     import json
-    import hashlib
     import pandas as pd
 
     metadata_path = Path("models/naive_bayes_metadata.json")
@@ -102,9 +101,7 @@ if __name__ == "__main__":
 
     dataset_path = Path(metadata["config"]["dataset_path"])
 
-    dataset_hash = hashlib.sha256(
-        dataset_path.read_bytes()
-    ).hexdigest()
+    dataset_hash = compute_dataset_hash(dataset_path)
 
     if dataset_hash != metadata["dataset_sha256"]:
         raise ValueError("Dataset does not match Naive Bayes metadata.")

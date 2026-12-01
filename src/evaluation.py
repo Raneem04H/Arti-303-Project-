@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
 
-import hashlib
+from src.dataset_hash import compute_dataset_hash
 import json
 from pathlib import Path
 
@@ -93,9 +93,7 @@ def main():
         metadata["config"]["dataset_path"]
     )
 
-    dataset_hash = hashlib.sha256(
-        dataset_path.read_bytes()
-    ).hexdigest()
+    dataset_hash = compute_dataset_hash(dataset_path)
 
     if dataset_hash != metadata["dataset_sha256"]:
         raise ValueError("Dataset hash mismatch.")
