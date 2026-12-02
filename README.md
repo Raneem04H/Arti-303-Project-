@@ -156,3 +156,22 @@ Personal or confidential information must not be uploaded or shared through the 
 **Currently in progress.**
 
 The initial dataset collection, loading, and validation stage has been prepared. Further development will include data preprocessing, exploratory analysis, machine learning model development, evaluation, and Streamlit integration.
+
+## Run the Streamlit app
+
+From the project root, activate a Python 3.12 virtual environment and install the app dependencies:
+
+```bash
+python -m pip install streamlit==1.68.0 pandas==3.1.1 numpy==2.5.5 scipy==1.18.1 scikit-learn==1.9.1 joblib==1.6.0
+```
+
+Start the app:
+
+```bash
+python -m streamlit run app.py
+```
+
+Open the Local URL shown in the terminal. Enter an English support ticket,
+or download the sample CSV from the app and upload it to classify multiple
+tickets. CSV files must include `subject` and `body` columns. Use **Choose a
+chart** to explore the dataset visualizations.
