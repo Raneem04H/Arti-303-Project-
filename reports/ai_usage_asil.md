@@ -1,40 +1,27 @@
-# AI Usage Documentation – Logistic Regression
+# AI Usage Report — Asil Alsagour
 
-## AI Tool Used
+## Tool Used
+ChatGPT.
 
-ChatGPT (OpenAI)
+## Purpose and Assistance
+ChatGPT was used to clarify project requirements and explain the TF-IDF and Logistic Regression workflow.
 
-## Purpose of AI Assistance
+It provided guidance and code suggestions for model training, prediction, model evaluation, and performance comparison.
 
-AI assistance was used to support the development of the Logistic Regression model for customer support ticket classification.
-
-It provided code suggestions for model training, TF-IDF integration, prediction, pipeline saving and loading, and unit testing.
-
-Additional assistance included environment setup, debugging, model evaluation, performance comparison, confusion matrix visualization, and error analysis documentation.
+Additional assistance included debugging errors, explaining evaluation metrics, interpreting confusion matrices, and organizing the error analysis documentation.
 
 ## Verification and Corrections
+The student reviewed the suggestions and verified the implementation through local execution and testing.
 
-The AI-generated code was executed and tested locally by the student.
+Verification included checking dataset integrity, confirming consistent training and testing splits, inspecting prediction outputs, and reviewing evaluation results.
 
-Verification included:
-
-- Checking dataset integrity using SHA-256.
-- Using the existing train/test split for consistent model comparison.
-- Training the model on 13,070 records.
-- Evaluating both models on 3,268 test records.
-- Testing predictions and pipeline saving and loading.
-- Running 12 Logistic Regression unit tests, all of which passed.
-- Running the combined test suite, with all 99 tests passing.
-- Inspecting the generated confusion matrices and evaluation results.
-
-The project dependencies were updated to include Matplotlib for visualization.
+Corrections included normalizing dataset line endings for consistent SHA-256 hashing and adding two tests to verify dataset integrity.
 
 ## Current Status
+The Logistic Regression model has been trained, saved, and tested successfully.
 
-The Logistic Regression model has been successfully trained, saved, and tested.
+Model evaluation, performance comparison, and error analysis have been completed.
 
-Model evaluation and comparison with Naive Bayes have been completed. Logistic Regression achieved an accuracy of 47.09%, compared to 39.75% for Naive Bayes.
+The combined test suite passed 101 tests at the integration stage. Logistic Regression was selected as the final classifier, achieving an accuracy of 47.09%.
 
-The comparison results, confusion matrices, and error analysis have been saved in the reports directory.
-
-Further model optimization remains a potential improvement.
+The Logistic Regression branch has been successfully merged into the main branch.
